@@ -10,54 +10,24 @@
 
 ---
 
-## Notes & running totals
-
-Label every line as you go and watch running totals update top to bottom. Press `=` anytime to lock a subtotal and keep calculating.
-
-- **Resizable columns** — long-press and drag the divider; your split saves automatically.
-- **Tabs** — keep budgets, trips, or lists separate. Tap `+` to add, or long-press to rename or delete.
-- **Undo & redo** — right beside your tabs, plus one-tap plain-text sharing.
+## Screenshots
 
 <p align="center">
-  <img src="assets/screenshots/mint-budget.jpg" alt="CalcNote budget sheet with notes and running totals" width="300" />
+  <img src="assets/screenshots/mint-budget.jpg" alt="Notes and running totals" width="205" />
+  <img src="assets/screenshots/black-scientific.jpg" alt="Scientific calculator mode" width="205" />
+  <img src="assets/screenshots/history.jpg" alt="Calculation history" width="205" />
+  <img src="assets/screenshots/settings.jpg" alt="Settings dialog" width="205" />
 </p>
 
----
+## Features
 
-## Scientific mode
-
-Keep the layout clean for everyday math, then switch on scientific mode whenever you need the extra power.
-
-- **Full toolkit** — `DEG`/`RAD`, trig & inverse trig, logs, roots, powers, factorials, `π`, and `e`.
-- **Quick recall** — `EXP`, `Ans`, and memory keys (`MC`, `MR`, `M−`, `M+`) right at your thumb.
-
-<p align="center">
-  <img src="assets/screenshots/black-scientific.jpg" alt="CalcNote scientific calculator mode" width="300" />
-</p>
-
----
-
-## History
-
-Every subtotal you lock with `=` and every cleared or deleted sheet is tucked away automatically — so nothing important disappears by accident.
-
-Tap any saved entry to reopen it as its own tab and pick up right where you left off.
-
-<p align="center">
-  <img src="assets/screenshots/history.jpg" alt="CalcNote calculation history dialog" width="300" />
-</p>
-
----
-
-## Settings
-
-No cluttered preference trees or hidden toggles. Everything lives in one calm sheet — flip scientific mode on or off and pick the theme that feels right.
-
-<p align="center">
-  <img src="assets/screenshots/settings.jpg" alt="CalcNote settings dialog" width="300" />
-</p>
-
----
+- **Notes & running totals** — Label every line and watch totals update top to bottom. Press `=` anytime to lock a subtotal and keep calculating.
+- **Resizable columns** — Long-press and drag the divider between numbers and notes; your split saves automatically.
+- **Tabs** — Keep budgets, trips, or lists separate. Tap `+` to add, or long-press any tab to rename or delete it.
+- **Undo, redo & history** — Undo (`↶`) and redo (`↷`) sit right beside your tabs, and every subtotal or cleared sheet is saved in **History**.
+- **Scientific mode** — Toggle it on in Settings for `DEG`/`RAD`, trig & inverse trig, logs, roots, powers, factorials, `π`, `e`, `EXP`, `Ans`, and memory keys (`MC`, `MR`, `M−`, `M+`).
+- **Simple settings** — Toggle scientific mode and switch themes from one clean dialog.
+- **Plain-text sharing** — Send any sheet through Android's share sheet with one tap.
 
 ## Themes
 
@@ -66,8 +36,6 @@ Five built-in palettes across dark, light, and pure AMOLED:
 <p align="center">
   <img src="assets/themes.svg" alt="CalcNote themes: Mint, Paper, Black, Ocean, and Rose" width="100%" />
 </p>
-
----
 
 ## Lightweight & Private
 
