@@ -13,10 +13,14 @@
 ## Screenshots
 
 <p align="center">
-  <img src="assets/screenshots/mint-budget.jpg" alt="Notes and running totals" width="205" />
-  <img src="assets/screenshots/black-scientific.jpg" alt="Scientific calculator mode" width="205" />
-  <img src="assets/screenshots/history.jpg" alt="Calculation history" width="205" />
-  <img src="assets/screenshots/settings.jpg" alt="Settings dialog" width="205" />
+  <sub>Notes &amp; running totals &nbsp;·&nbsp; Scientific mode &nbsp;·&nbsp; History &nbsp;·&nbsp; Settings</sub>
+</p>
+
+<p align="center">
+  <img src="assets/screenshots/mint-budget.jpg" alt="Notes and running totals" width="148" />
+  <img src="assets/screenshots/black-scientific.jpg" alt="Scientific calculator mode" width="148" />
+  <img src="assets/screenshots/history.jpg" alt="Calculation history" width="148" />
+  <img src="assets/screenshots/settings.jpg" alt="Settings dialog" width="148" />
 </p>
 
 ## Features
