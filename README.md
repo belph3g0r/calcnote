@@ -4,6 +4,8 @@
 
 <p>A simple, minimal notepad calculator for Android.</p>
 
+<p><a href="https://github.com/belph3g0r/calcnote/releases/latest/download/CalcNote-v1.0.apk"><strong>Download v1.0 (APK)</strong></a> &nbsp;·&nbsp; <a href="https://github.com/belph3g0r/calcnote/releases/latest">Release notes</a></p>
+
 </div>
 
 ---
@@ -84,7 +86,7 @@ CalcNote is **1.1 MB**, opens fast, and works completely on your device.
 
 | | |
 | :--- | :--- |
-| **Version** | 2.0 |
+| **Version** | 1.0 |
 | **Size** | 1.1 MB |
 | **Requires** | Android 7.0 or newer |
 | **Network** | Offline — no internet access |
