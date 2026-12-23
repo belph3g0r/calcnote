@@ -2,12 +2,7 @@
 
 <h1>CalcNote</h1>
 
-<p>A simple, minimal notepad calculator for Android.<br />
-Numbers on the left. Notes on the right. Nothing getting in the way.</p>
-
-<p><sub>Android 7.0+ &nbsp;·&nbsp; Version 2.0 &nbsp;·&nbsp; 1.1 MB &nbsp;·&nbsp; 100% Offline &nbsp;·&nbsp; All Rights Reserved</sub></p>
-
-<p><sub><em>Release download link will be added once published.</em></sub></p>
+<p>A simple, minimal notepad calculator for Android.</p>
 
 </div>
 
@@ -82,6 +77,18 @@ CalcNote is **1.1 MB**, opens fast, and works completely on your device.
 - **No extra permissions** — no access to storage, contacts, camera, mic, or location.
 - **Stored locally** — your tabs, history, theme, and divider split stay on your phone (`allowBackup="false"`).
 - **Signed &amp; optimized** — built with R8 optimization and signed with a dedicated RSA-4096 key (v2 &amp; v3 schemes).
+
+<br />
+
+## Details
+
+| | |
+| :--- | :--- |
+| **Version** | 2.0 |
+| **Size** | 1.1 MB |
+| **Requires** | Android 7.0 or newer |
+| **Network** | Offline — no internet access |
+| **License** | All Rights Reserved |
 
 <br />
 
