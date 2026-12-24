@@ -4,7 +4,7 @@
 
 <p>A simple, minimal notepad calculator for Android.</p>
 
-<p><a href="https://github.com/belph3g0r/calcnote/releases/latest/download/CalcNote-v1.0.apk"><strong>Download v1.0 (APK)</strong></a> &nbsp;·&nbsp; <a href="https://github.com/belph3g0r/calcnote/releases/latest">Release notes</a></p>
+<p><a href="https://github.com/belph3g0r/calcnote/releases/latest/download/CalcNote-v1.5.apk"><strong>Download v1.5 (APK)</strong></a> &nbsp;·&nbsp; <a href="https://github.com/belph3g0r/calcnote/releases/latest">Release notes</a> &nbsp;·&nbsp; <a href="https://github.com/belph3g0r/calcnote/releases">All versions</a></p>
 
 </div>
 
@@ -76,9 +76,24 @@ CalcNote is **1.1 MB**, opens fast, and works completely on your device.
 - **Stored locally** — your tabs, history, theme, and divider split stay on your phone (`allowBackup="false"`).
 - **Signed & optimized** — built with R8 optimization and signed with a dedicated RSA-4096 key (v2 & v3 schemes).
 
+## What's Fixed in v1.5
+
+CalcNote **v1.5** updates directly over v1.0 (same RSA-4096 signing key) and fixes calculation accuracy, operator behavior, and input edge cases:
+
+- **Exact decimal arithmetic** — `+`, `−`, `×`, `M+`, and `M−` now use `BigDecimal` math to avoid floating-point rounding noise (e.g., `0.1 + 0.2 = 0.3`).
+- **Proper order of operations** — `×` and `÷` rows bind to the number directly above them; press `=` to close and lock a group.
+- **Standalone percentage fix** — relative `+`/`−` percentages apply only to standalone percentage rows (e.g., `+ 10%`), not grouped expressions ending in `%`.
+- **Implicit multiplication** — expressions with trailing digits (e.g., `(2)3`, `2!3`) now multiply as expected.
+- **Invalid expression errors** — invalid or incomplete lines now show `Error` instead of being silently skipped in the running total.
+- **Scientific notation & precision** — tiny non-zero values (`1e-12` to `1e-9`) display in scientific notation instead of rounding to `0.00`, `1E+n` exponents parse properly, `EXP` blocks duplicate or invalid placements (and non-sign operators after `E`), and `Ans`/`MR` recall uses 15-digit `BigDecimal.valueOf` precision.
+- **Safer `Ans` / `MR` insertion** — auto-wraps recalled values in parentheses when placed right after a digit or decimal, returns `0` for `Ans` on the first row, and ignores empty or invalid values.
+- **Smarter input & backspace** — leading `.` formats as `0.`; `%`, `!`, `^`, `x²`, `x⁻¹`, and `EXP` are ignored without a preceding value; pressing `⌫` on a row with an empty expression and a note moves up instead of deleting the note.
+- **State safety** — added bounds guards for active tab index, theme index, empty tab lists, and divider split.
+
 ## Details
 
-- **Version:** 1.0
+- **Current Version:** [v1.5](https://github.com/belph3g0r/calcnote/releases/tag/v1.5) (in-place update over [v1.0](https://github.com/belph3g0r/calcnote/releases/tag/v1.0))
+- **Previous Version:** [v1.0](https://github.com/belph3g0r/calcnote/releases/tag/v1.0) — initial public release
 - **Size:** 1.1 MB
 - **Requires:** Android 7.0 or newer
 - **Network:** Offline — no internet access
